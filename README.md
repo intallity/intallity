@@ -1,6 +1,6 @@
 <div align="center">
 
-# intally
+[![intally](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=42&duration=3000&pause=1500&color=888888&center=true&vCenter=true&width=500&height=80&lines=intally)](https://intallity.github.io)
 
 [![Website](https://img.shields.io/badge/Website-181818?style=for-the-badge&logo=googlechrome&logoColor=white)](https://intallity.github.io)
 [![Telegram](https://img.shields.io/badge/Telegram-181818?style=for-the-badge&logo=telegram&logoColor=26A5E4)](https://t.me/int4lly)
@@ -11,8 +11,7 @@
 
 ### Interests
 
-![Codex](https://img.shields.io/badge/Codex-181818?style=for-the-badge&logo=openai&logoColor=white)
-![Antigravity](https://img.shields.io/badge/Antigravity-181818?style=for-the-badge&logo=google&logoColor=4285F4)
-![Vibe Coding](https://img.shields.io/badge/Vibe_Coding-181818?style=for-the-badge&logoColor=white)
+Codex · Antigravity · Vibe Coding  
+AI Agents · AI-Assisted Development · Automation
 
 </div>
